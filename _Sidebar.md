@@ -2,7 +2,7 @@
 
 ### [General Changes](https://github.com/Jvkeh/Tinkers-Toolkit/wiki/General-Changes)
 
-### Client-Specific
+### Client Specific
 * [Chat Keybinds](https://github.com/Jvkeh/Tinkers-Toolkit/wiki/Chat-Keybinds)
 
 ### Commands
