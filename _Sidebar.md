@@ -1,4 +1,4 @@
-## Features
+## [Home](https://github.com/Jvkeh/Tinkers-Toolkit/wiki)
 
 ### [General Changes](https://github.com/Jvkeh/Tinkers-Toolkit/wiki/General-Changes)
 
