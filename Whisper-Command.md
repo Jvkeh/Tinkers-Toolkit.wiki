@@ -1,0 +1,1 @@
+The whisper command allows a user to message their neighbours and Storytellers in private messages. This feature is disabled during the daytime, for app parity.
